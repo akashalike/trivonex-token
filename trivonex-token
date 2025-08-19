@@ -1,0 +1,12 @@
+{
+  "name": "Trivonex",
+  "symbol": "TRV",
+  "description": "Trivonex (TRV) is a utility token on Solana with a fixed supply of 10 million.",
+  "image": "https://raw.githubusercontent.com/akashalike/trivonex-token/main/trivonex.png",
+  "extensions": {
+    "website": "https://trivonex.com",
+    "twitter": "https://x.com/trivonextrx",
+    "telegram": "https://t.me/Trivonex"
+  },
+  "tags": ["utility", "token", "solana"]
+}
